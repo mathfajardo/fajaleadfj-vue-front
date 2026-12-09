@@ -34,15 +34,6 @@ const router = createRouter({
                     },
                 },
                 {
-                    path: "/fajalead/clientesCadastro",
-                    name: "clientescadastro",
-                    component: () =>
-                        import("@/views/fajalead/ClientesCadastro.vue"),
-                    meta: {
-                        auth: true,
-                    },
-                },
-                {
                     path: "/fajalead/clientesCadastroLeads/:id",
                     name: "clientescadastroleads",
                     component: () =>
