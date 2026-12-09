@@ -192,8 +192,8 @@ function deleteSelectedProducts() {
                         icon="pi pi-plus"
                         severity="secondary"
                         class="mr-2"
-                        @click="$router.push('/fajalead/clientesCadastro')"
-                    />
+                        @click=""
+                    >
                     <Button
                         label="Deletar"
                         icon="pi pi-trash"
